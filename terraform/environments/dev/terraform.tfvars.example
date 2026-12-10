@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid               = "ocid1.tenancy.oc1..exampleplaceholder"
+region                     = "ap-mumbai-1"
+compartment_ocid           = "ocid1.compartment.oc1..exampleplaceholder"
+workload_compartment_ocids = ["ocid1.compartment.oc1..exampleplaceholder"]
+zpr_status                 = "ENABLED"
+alarm_email                = "ops@example.com"
