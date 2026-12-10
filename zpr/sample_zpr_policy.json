@@ -1,0 +1,22 @@
+{
+  "_comment": "SIMULATED posture document, hand-written to demo the auditor. Not an export from an OCI tenancy.",
+  "configuration": {"status": "ENABLED", "default_deny": true},
+  "policies": [
+    {
+      "name": "instances-read-buckets",
+      "statements": [
+        "allow any-user to read objects in tenancy where request.principal.type = 'instance'",
+        "allow any-user to read buckets in tenancy where request.principal.type = 'instance'"
+      ]
+    },
+    {
+      "name": "functions-write-queue",
+      "statements": [
+        "allow any-user to use queues in tenancy where request.principal.type = 'function'"
+      ]
+    }
+  ],
+  "exemptions": [
+    {"resource": "legacy-peering-vcn", "reason": "migration window", "expires": "2027-01-31"}
+  ]
+}
